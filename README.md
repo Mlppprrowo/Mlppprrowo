@@ -1,8 +1,15 @@
-<div align="center">守望呀
-目标是成为全栈开发者! — React | js | python | Django
-可接单  ·  上海🏙️  
-电子邮箱：guan520pprr@gmail.com 
-个人网站(待未来有时间完善，现在套的是模板哦ovo）：shessw.com
+div align="center">
+# 守望呀
+ 
+目标是成为全栈开发者 — React · JavaScript · Python · Django
+ 
+`可接单`&nbsp;&nbsp;·&nbsp;&nbsp;`上海`&nbsp;&nbsp;·&nbsp;&nbsp;`全栈开发`
+ 
+[邮箱](mailto:guan520pprr@gmail.com) · [个人网站](https://shessw.com)
+ 
+</div>
+<br/>
+---
 
 
 
@@ -32,8 +39,8 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 
-<br/>GitHub 动态
-
+## GitHub 动态
+ 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Mlppprrowo&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=27272a" width="48%"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mlppprrowo&hide_border=true&theme=transparent&background=00000000&stroke=27272a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=c9d1d9" width="48%"/>
@@ -41,6 +48,9 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mlppprrowo&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&border_color=27272a" width="48%"/>
 </div>
 <br/>
-<div align="center">目前正在开发/学习：[开发：一款面向企业的后端部分/学习：langchain进度追平中...]😊
-
+---
+ 
+<div align="center">
+**目前正在开发/学习：** 开发一款面向企业的后端部分 · langchain 进度追平中...
+ 
 </div>
