@@ -35,10 +35,10 @@
 <br/>GitHub 动态
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Swwwwes&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=27272a" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swwwwes&hide_border=true&theme=transparent&background=00000000&stroke=27272a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=c9d1d9" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Mlppprrowo&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=27272a" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mlppprrowo&hide_border=true&theme=transparent&background=00000000&stroke=27272a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=c9d1d9" width="48%"/>
 <br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swwwwes&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&border_color=27272a" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mlppprrowo&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&border_color=27272a" width="48%"/>
 </div>
 <br/>
 <div align="center">目前正在开发/学习：[开发：一款面向企业的后端部分/学习：langchain进度追平中...]😊
