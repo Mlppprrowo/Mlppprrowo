@@ -2,7 +2,7 @@
 
 # 守望呀
 
-目标是成为全栈开发者 — React · JavaScript · Python · Django
+目标是成为全栈开发者!!!
 
 `可接单`&nbsp;&nbsp;·&nbsp;&nbsp;`上海🏙️`&nbsp;&nbsp;·&nbsp;&nbsp;
 
