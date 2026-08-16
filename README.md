@@ -4,7 +4,7 @@
 
 目标是成为全栈开发者!!!
 
-`可接单`&nbsp;&nbsp;·&nbsp;&nbsp;`上海🏙️`&nbsp;&nbsp;·&nbsp;&nbsp;
+`可接单`&nbsp;&nbsp;·&nbsp;&nbsp;`上海🏙️`
 
 [邮箱](mailto:guan520pprr@gmail.com) · [个人网站](https://shessw.com)（待未来有时间完善，现在套的是模板哦ovo）
 
@@ -65,13 +65,8 @@
 
 ## GitHub 动态
 
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Mlppprrowo&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=27272a)
-
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Mlppprrowo&hide_border=true&theme=transparent&background=00000000&stroke=27272a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=c9d1d9)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mlppprrowo&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=c9d1d9&border_color=27272a)
 
 </div>
 
@@ -81,6 +76,6 @@
 
 <div align="center">
 
-**目前正在开发/学习：** 开发一款面向企业的后端部分 · langchain 进度追平中...
+**目前正在开发/学习：** 开发：一款面向企业的后端部分 · 学习：langchain 进度追平中...
 
 </div>
